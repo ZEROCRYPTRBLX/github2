@@ -1,0 +1,6 @@
+{
+  "name": "CloudPC Lab",
+  "description": "Self-hosted control plane for managing repositories, encrypted secrets, custom workflows, and user-owned RDP + Tailscale runners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
